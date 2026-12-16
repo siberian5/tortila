@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "openscad": {
+      "commit": "0865c849befd2021490679f96a8dee58c84ac857",
+      "computedHash": "ce2e89953e40a143fa5464c090e30d7a17b29b4fa91b3ab7b66be4619e95cd07",
+      "skillPath": "skills/openscad/SKILL.md",
+      "source": "mitsuhiko/agent-stuff",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
